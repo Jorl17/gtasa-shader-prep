@@ -24,7 +24,7 @@ I normally install my whole game with [App Recipes](https://github.com/Jorl17/ap
 
 ## How it works
 
-**The problem.** [Proper Shaders](https://www.patreon.com/djjr) creates a shader when something is drawn with it for the first time. The driver of the graphics card then finishes all its other work and compiles the shader, and the game stands still.
+**The problem.** [Proper Shaders](https://www.patreon.com/djjr) creates a shader when something is drawn with it for the first time. The driver of the graphics card then compiles the shader, and the game stands still.
 
 **Creating the shaders early.** We find all shaders in the `.psfx` files of [Proper Shaders](https://www.patreon.com/djjr) and create them while the menu and the loading screen are shown, some in each frame. When [Proper Shaders](https://www.patreon.com/djjr) asks for one later, it gets the finished one. It has the same code, so nothing looks different.
 
